@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=40&color=FF2E63&center=true&vCenter=true&width=600&height=70&repeat=false&lines=Hi%2C+I'm+Trea" alt="Hi, I'm Trea" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=40&color=FF2E63&center=true&vCenter=true&width=600&height=70&repeat=false&lines=Hi%2C+I'm+Trea+(TreaByte??+Get+it?)" alt="Hi, I'm Trea" />
 </p>
 
 <p align="center">
