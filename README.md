@@ -23,7 +23,7 @@
 ![C](https://img.shields.io/badge/C-0D0D0D?style=for-the-badge&logo=c&logoColor=FF2E63)
 ![Python](https://img.shields.io/badge/PYTHON-0D0D0D?style=for-the-badge&logo=python&logoColor=FF2E63)
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-0D0D0D?style=for-the-badge&logo=javascript&logoColor=FF2E63)
-![C#](https://img.shields.io/badge/C#-0D0D0D?style=for-the-badge&logo=c#&logoColor=FF2E63)
+![C#](https://img.shields.io/badge/C%23-0D0D0D?style=for-the-badge&logo=dotnet&logoColor=FF2E63)
 ![HTML5](https://img.shields.io/badge/HTML5-0D0D0D?style=for-the-badge&logo=html5&logoColor=FF2E63)
 ![CSS](https://img.shields.io/badge/CSS-0D0D0D?style=for-the-badge&logo=css&logoColor=FF2E63)
 
